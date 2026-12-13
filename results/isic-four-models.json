@@ -1,0 +1,61 @@
+{
+  "train": 320757,
+  "test": 80188,
+  "test_positive_rate": 0.0009602434279443309,
+  "train_positives": 316,
+  "test_positives": 77,
+  "models": {
+    "PubMedCLIP zero-shot": {
+      "roc_auc": 0.6264258017325636,
+      "pr_auc_average_precision": 0.0025348269226040747,
+      "accuracy": 0.03087743802065147,
+      "sensitivity": 1.0,
+      "specificity": 0.029945949994382794,
+      "f1": 0.0019777566588755043,
+      "threshold": 0.5,
+      "tn": 2399,
+      "fp": 77712,
+      "fn": 0,
+      "tp": 77
+    },
+    "Fusion logistic regression": {
+      "roc_auc": 0.9112152343169307,
+      "pr_auc_average_precision": 0.021490384561238658,
+      "accuracy": 0.8801940439966079,
+      "sensitivity": 0.7662337662337663,
+      "specificity": 0.8803035787844365,
+      "f1": 0.012133676092544987,
+      "threshold": 0.5,
+      "tn": 70522,
+      "fp": 9589,
+      "fn": 18,
+      "tp": 59
+    },
+    "Fusion random forest": {
+      "roc_auc": 0.6618364097736469,
+      "pr_auc_average_precision": 0.004646478117429776,
+      "accuracy": 0.9990397565720557,
+      "sensitivity": 0.0,
+      "specificity": 1.0,
+      "f1": 0.0,
+      "threshold": 0.5,
+      "tn": 80111,
+      "fp": 0,
+      "fn": 77,
+      "tp": 0
+    },
+    "ResNet50": {
+      "roc_auc": 0.898267614723532,
+      "pr_auc_average_precision": 0.029423287840673863,
+      "accuracy": 0.9892003791090936,
+      "sensitivity": 0.2597402597402597,
+      "specificity": 0.989901511652582,
+      "f1": 0.04415011037527594,
+      "threshold": 0.5,
+      "tn": 79302,
+      "fp": 809,
+      "fn": 57,
+      "tp": 20
+    }
+  }
+}

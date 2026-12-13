@@ -1,0 +1,222 @@
+[
+  {
+    "fold": 1,
+    "models": {
+      "field_labels": {
+        "roc_auc": 0.9119364738568094,
+        "pr_auc_average_precision": 0.02182254401357031,
+        "accuracy": 0.882064648077019,
+        "sensitivity": 0.7532467532467533,
+        "specificity": 0.8821884635068842,
+        "f1": 0.012117413558967931,
+        "threshold": 0.5,
+        "tn": 70673,
+        "fp": 9438,
+        "fn": 19,
+        "tp": 58
+      },
+      "site_first": {
+        "roc_auc": 0.9126951614375314,
+        "pr_auc_average_precision": 0.021625854872573617,
+        "accuracy": 0.8845213747692922,
+        "sensitivity": 0.7662337662337663,
+        "specificity": 0.8846350688419817,
+        "f1": 0.012582640221795692,
+        "threshold": 0.5,
+        "tn": 70869,
+        "fp": 9242,
+        "fn": 18,
+        "tp": 59
+      },
+      "prompt_mean": {
+        "roc_auc": 0.9127645456863666,
+        "pr_auc_average_precision": 0.021598894658577655,
+        "accuracy": 0.8829874794233551,
+        "sensitivity": 0.7532467532467533,
+        "specificity": 0.8831121818476864,
+        "f1": 0.012211811769659964,
+        "threshold": 0.5,
+        "tn": 70747,
+        "fp": 9364,
+        "fn": 19,
+        "tp": 58
+      }
+    }
+  },
+  {
+    "fold": 2,
+    "models": {
+      "field_labels": {
+        "roc_auc": 0.8996987459121248,
+        "pr_auc_average_precision": 0.036625965409873514,
+        "accuracy": 0.8933132139472241,
+        "sensitivity": 0.7142857142857143,
+        "specificity": 0.8934852891612887,
+        "f1": 0.012694748990190421,
+        "threshold": 0.5,
+        "tn": 71578,
+        "fp": 8533,
+        "fn": 22,
+        "tp": 55
+      },
+      "site_first": {
+        "roc_auc": 0.9017974573266605,
+        "pr_auc_average_precision": 0.03626867065893209,
+        "accuracy": 0.8914924926422906,
+        "sensitivity": 0.6883116883116883,
+        "specificity": 0.8916877832008089,
+        "f1": 0.012035880549562847,
+        "threshold": 0.5,
+        "tn": 71434,
+        "fp": 8677,
+        "fn": 24,
+        "tp": 53
+      },
+      "prompt_mean": {
+        "roc_auc": 0.9016510695306367,
+        "pr_auc_average_precision": 0.03624612290930576,
+        "accuracy": 0.8921035566418916,
+        "sensitivity": 0.7012987012987013,
+        "specificity": 0.8922869518543022,
+        "f1": 0.012328767123287671,
+        "threshold": 0.5,
+        "tn": 71482,
+        "fp": 8629,
+        "fn": 23,
+        "tp": 54
+      }
+    }
+  },
+  {
+    "fold": 3,
+    "models": {
+      "field_labels": {
+        "roc_auc": 0.9231236267000344,
+        "pr_auc_average_precision": 0.03429391175058471,
+        "accuracy": 0.9000910303891861,
+        "sensitivity": 0.7831325301204819,
+        "specificity": 0.9002122082137062,
+        "f1": 0.01596659297469909,
+        "threshold": 0.5,
+        "tn": 72116,
+        "fp": 7994,
+        "fn": 18,
+        "tp": 65
+      },
+      "site_first": {
+        "roc_auc": 0.9230251175717725,
+        "pr_auc_average_precision": 0.03353523031821077,
+        "accuracy": 0.9001533799708203,
+        "sensitivity": 0.7710843373493976,
+        "specificity": 0.9002871052303083,
+        "f1": 0.015734480639213275,
+        "threshold": 0.5,
+        "tn": 72122,
+        "fp": 7988,
+        "fn": 19,
+        "tp": 64
+      },
+      "prompt_mean": {
+        "roc_auc": 0.9232567268198998,
+        "pr_auc_average_precision": 0.03327923252603576,
+        "accuracy": 0.9001658498871472,
+        "sensitivity": 0.7710843373493976,
+        "specificity": 0.9002995880664086,
+        "f1": 0.01573641504794689,
+        "threshold": 0.5,
+        "tn": 72123,
+        "fp": 7987,
+        "fn": 19,
+        "tp": 64
+      }
+    }
+  },
+  {
+    "fold": 4,
+    "models": {
+      "field_labels": {
+        "roc_auc": 0.8684142637207173,
+        "pr_auc_average_precision": 0.032877980199491744,
+        "accuracy": 0.8798448645682646,
+        "sensitivity": 0.7307692307692307,
+        "specificity": 0.8799900137311197,
+        "f1": 0.011693507026361677,
+        "threshold": 0.5,
+        "tn": 70496,
+        "fp": 9614,
+        "fn": 21,
+        "tp": 57
+      },
+      "site_first": {
+        "roc_auc": 0.8685680586629282,
+        "pr_auc_average_precision": 0.033065206120069045,
+        "accuracy": 0.881328877138724,
+        "sensitivity": 0.7307692307692307,
+        "specificity": 0.8814754712270628,
+        "f1": 0.011838006230529595,
+        "threshold": 0.5,
+        "tn": 70615,
+        "fp": 9495,
+        "fn": 21,
+        "tp": 57
+      },
+      "prompt_mean": {
+        "roc_auc": 0.8676859382451693,
+        "pr_auc_average_precision": 0.0324378914803142,
+        "accuracy": 0.880530752731082,
+        "sensitivity": 0.7307692307692307,
+        "specificity": 0.8806765697166397,
+        "f1": 0.011759851454507943,
+        "threshold": 0.5,
+        "tn": 70551,
+        "fp": 9559,
+        "fn": 21,
+        "tp": 57
+      }
+    }
+  },
+  {
+    "fold": 5,
+    "models": {
+      "field_labels": {
+        "roc_auc": 0.9235653540484398,
+        "pr_auc_average_precision": 0.027183120758363277,
+        "accuracy": 0.8881752880730284,
+        "sensitivity": 0.7692307692307693,
+        "specificity": 0.8882910997378605,
+        "f1": 0.013205678441729944,
+        "threshold": 0.5,
+        "tn": 71161,
+        "fp": 8949,
+        "fn": 18,
+        "tp": 60
+      },
+      "site_first": {
+        "roc_auc": 0.9219896360453094,
+        "pr_auc_average_precision": 0.026081028128991594,
+        "accuracy": 0.8868658652167407,
+        "sensitivity": 0.7564102564102564,
+        "specificity": 0.8869928847834228,
+        "f1": 0.012840043525571273,
+        "threshold": 0.5,
+        "tn": 71057,
+        "fp": 9053,
+        "fn": 19,
+        "tp": 59
+      },
+      "prompt_mean": {
+        "roc_auc": 0.9218528049572864,
+        "pr_auc_average_precision": 0.026425259426415656,
+        "accuracy": 0.8873896343592558,
+        "sensitivity": 0.7692307692307693,
+        "specificity": 0.8875046810635376,
+        "f1": 0.013114754098360656,
+        "threshold": 0.5,
+        "tn": 71098,
+        "fp": 9012,
+        "fn": 18,
+        "tp": 60
+      }
+    }
+  }
+]

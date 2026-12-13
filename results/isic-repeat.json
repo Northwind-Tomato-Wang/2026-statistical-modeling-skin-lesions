@@ -1,0 +1,222 @@
+[
+  {
+    "fold": 1,
+    "models": {
+      "repeated_mm": {
+        "roc_auc": 0.9320896801142958,
+        "pr_auc_average_precision": 0.025724642960885103,
+        "accuracy": 0.8958821768843218,
+        "sensitivity": 0.8311688311688312,
+        "specificity": 0.8959443771766674,
+        "f1": 0.015099681491093548,
+        "threshold": 0.5,
+        "tn": 71775,
+        "fp": 8336,
+        "fn": 13,
+        "tp": 64
+      },
+      "equivalent_cm": {
+        "roc_auc": 0.9324275230455407,
+        "pr_auc_average_precision": 0.026160178458304345,
+        "accuracy": 0.8946351074973812,
+        "sensitivity": 0.8311688311688312,
+        "specificity": 0.8946961091485564,
+        "f1": 0.014923632971901597,
+        "threshold": 0.5,
+        "tn": 71675,
+        "fp": 8436,
+        "fn": 13,
+        "tp": 64
+      },
+      "longer_control": {
+        "roc_auc": 0.9300243639223305,
+        "pr_auc_average_precision": 0.0249387098351145,
+        "accuracy": 0.8931261535391829,
+        "sensitivity": 0.8441558441558441,
+        "specificity": 0.893173222154261,
+        "f1": 0.014942528735632184,
+        "threshold": 0.5,
+        "tn": 71553,
+        "fp": 8558,
+        "fn": 12,
+        "tp": 65
+      }
+    }
+  },
+  {
+    "fold": 2,
+    "models": {
+      "repeated_mm": {
+        "roc_auc": 0.9081337955275368,
+        "pr_auc_average_precision": 0.04535472721600759,
+        "accuracy": 0.9070559185913104,
+        "sensitivity": 0.7662337662337663,
+        "specificity": 0.9071912721099474,
+        "f1": 0.015585787874785366,
+        "threshold": 0.5,
+        "tn": 72676,
+        "fp": 7435,
+        "fn": 18,
+        "tp": 59
+      },
+      "equivalent_cm": {
+        "roc_auc": 0.9069515073809116,
+        "pr_auc_average_precision": 0.04320685423804134,
+        "accuracy": 0.9067566219384446,
+        "sensitivity": 0.7532467532467533,
+        "specificity": 0.9069041704634819,
+        "f1": 0.01527722902673515,
+        "threshold": 0.5,
+        "tn": 72653,
+        "fp": 7458,
+        "fn": 19,
+        "tp": 58
+      },
+      "longer_control": {
+        "roc_auc": 0.9045872553131231,
+        "pr_auc_average_precision": 0.03943608540379124,
+        "accuracy": 0.9041751883074775,
+        "sensitivity": 0.7272727272727273,
+        "specificity": 0.9043452210058543,
+        "f1": 0.014366341713699333,
+        "threshold": 0.5,
+        "tn": 72448,
+        "fp": 7663,
+        "fn": 21,
+        "tp": 56
+      }
+    }
+  },
+  {
+    "fold": 3,
+    "models": {
+      "repeated_mm": {
+        "roc_auc": 0.9272522871413253,
+        "pr_auc_average_precision": 0.04149059759218595,
+        "accuracy": 0.9123115483895103,
+        "sensitivity": 0.7590361445783133,
+        "specificity": 0.9124703532642616,
+        "f1": 0.01760268231349539,
+        "threshold": 0.5,
+        "tn": 73098,
+        "fp": 7012,
+        "fn": 20,
+        "tp": 63
+      },
+      "equivalent_cm": {
+        "roc_auc": 0.9281584207257191,
+        "pr_auc_average_precision": 0.03999831060192897,
+        "accuracy": 0.9119125110670507,
+        "sensitivity": 0.7710843373493976,
+        "specificity": 0.9120584196729496,
+        "f1": 0.017797552836484983,
+        "threshold": 0.5,
+        "tn": 73065,
+        "fp": 7045,
+        "fn": 19,
+        "tp": 64
+      },
+      "longer_control": {
+        "roc_auc": 0.9282504628425072,
+        "pr_auc_average_precision": 0.038455555665174515,
+        "accuracy": 0.9095931066302545,
+        "sensitivity": 0.7951807228915663,
+        "specificity": 0.9097116464860816,
+        "f1": 0.017881332972094283,
+        "threshold": 0.5,
+        "tn": 72877,
+        "fp": 7233,
+        "fn": 17,
+        "tp": 66
+      }
+    }
+  },
+  {
+    "fold": 4,
+    "models": {
+      "repeated_mm": {
+        "roc_auc": 0.8878690838558521,
+        "pr_auc_average_precision": 0.03637034205931005,
+        "accuracy": 0.8972539532099566,
+        "sensitivity": 0.6923076923076923,
+        "specificity": 0.8974535014355262,
+        "f1": 0.012938780400143764,
+        "threshold": 0.5,
+        "tn": 71895,
+        "fp": 8215,
+        "fn": 24,
+        "tp": 54
+      },
+      "equivalent_cm": {
+        "roc_auc": 0.8870018468195975,
+        "pr_auc_average_precision": 0.03596936949837388,
+        "accuracy": 0.8964433581084451,
+        "sensitivity": 0.6794871794871795,
+        "specificity": 0.896654599925103,
+        "f1": 0.012604042806183116,
+        "threshold": 0.5,
+        "tn": 71831,
+        "fp": 8279,
+        "fn": 25,
+        "tp": 53
+      },
+      "longer_control": {
+        "roc_auc": 0.8848730431554049,
+        "pr_auc_average_precision": 0.03596059860339043,
+        "accuracy": 0.8937871003142615,
+        "sensitivity": 0.6794871794871795,
+        "specificity": 0.8939957558357259,
+        "f1": 0.012292705554911285,
+        "threshold": 0.5,
+        "tn": 71618,
+        "fp": 8492,
+        "fn": 25,
+        "tp": 53
+      }
+    }
+  },
+  {
+    "fold": 5,
+    "models": {
+      "repeated_mm": {
+        "roc_auc": 0.9266146868568539,
+        "pr_auc_average_precision": 0.028567733160341995,
+        "accuracy": 0.8992617349229312,
+        "sensitivity": 0.782051282051282,
+        "specificity": 0.8993758581949819,
+        "f1": 0.014878048780487804,
+        "threshold": 0.5,
+        "tn": 72049,
+        "fp": 8061,
+        "fn": 17,
+        "tp": 61
+      },
+      "equivalent_cm": {
+        "roc_auc": 0.9238455777152568,
+        "pr_auc_average_precision": 0.028870442047934552,
+        "accuracy": 0.8989499675761959,
+        "sensitivity": 0.782051282051282,
+        "specificity": 0.8990637872924728,
+        "f1": 0.014832826747720365,
+        "threshold": 0.5,
+        "tn": 72024,
+        "fp": 8086,
+        "fn": 17,
+        "tp": 61
+      },
+      "longer_control": {
+        "roc_auc": 0.9245964683176018,
+        "pr_auc_average_precision": 0.027330099583222654,
+        "accuracy": 0.8961814735371876,
+        "sensitivity": 0.7307692307692307,
+        "specificity": 0.8963425290225939,
+        "f1": 0.0135087095627444,
+        "threshold": 0.5,
+        "tn": 71806,
+        "fp": 8304,
+        "fn": 21,
+        "tp": 57
+      }
+    }
+  }
+]

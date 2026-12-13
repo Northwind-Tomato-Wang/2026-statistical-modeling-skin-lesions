@@ -1,0 +1,35 @@
+{
+  "rows": 401059,
+  "diagnostic_labels": {
+    "Benign": 400552,
+    "Malignant": 393,
+    "Indeterminate": 114
+  },
+  "competition_target_counts": {
+    "0": 400666,
+    "1": 393
+  },
+  "age": {
+    "n": 398261,
+    "mean": 58.01298645862889,
+    "sample_std": 13.596164508187282,
+    "skewness": -0.26400539587847804,
+    "excess_kurtosis": -0.2898298184588208,
+    "dagostino_pearson_p_value": 0.0,
+    "benign_median": 60.0,
+    "malignant_median": 60.0,
+    "mann_whitney_two_sided_p_value": 1.1995566664613325e-06
+  },
+  "sex_counts": {
+    "male": 265546,
+    "female": 123996
+  },
+  "target_skewness": 31.89851020651511,
+  "target_excess_kurtosis": 1015.5200175877654,
+  "site_chi_square": {
+    "statistic": 378.341558861198,
+    "df": 4,
+    "p_value": 1.328367196841144e-80,
+    "min_expected_cell_count": 11.975821079020397
+  }
+}

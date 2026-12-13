@@ -1,0 +1,23 @@
+[
+  {
+    "epoch": 1,
+    "train_loss": 0.2980671505220463,
+    "seconds": 592.3185077999997,
+    "images_per_second": 541.5279039504634,
+    "peak_cuda_mib": 5828
+  },
+  {
+    "epoch": 2,
+    "train_loss": 0.2543563205557478,
+    "seconds": 555.4082099999996,
+    "images_per_second": 577.5157698875215,
+    "peak_cuda_mib": 5827
+  },
+  {
+    "epoch": 3,
+    "train_loss": 0.23610978774430488,
+    "seconds": 554.0730807,
+    "images_per_second": 578.9073881639672,
+    "peak_cuda_mib": 5827
+  }
+]

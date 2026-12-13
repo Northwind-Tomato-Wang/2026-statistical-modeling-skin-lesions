@@ -1,0 +1,6 @@
+{
+  "background_size": 32,
+  "examples": 100,
+  "global_image_mean_sum_abs_shap": 0.014388603833415132,
+  "global_text_mean_sum_abs_shap": 0.0034586701494842215
+}
