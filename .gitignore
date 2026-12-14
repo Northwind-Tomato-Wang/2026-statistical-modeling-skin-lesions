@@ -16,3 +16,5 @@ sd-198/
 *.pth
 *.safetensors
 *.zip
+research/
+!checkpoints/text.pt
